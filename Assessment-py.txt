@@ -1,0 +1,21 @@
+Assessment
+-------------
+
+1. What is JavaScript ?
+2. Features of JavaScript ?
+3. Difference between VAR, LET, CONST?
+4. Where is JavaScript used?
+5. What are data types in JavaScript?
+6. What is undefined vs null?
+7. What is a function in JavaScript?
+8. What is an array in JavaScript?
+9. How to find array length?
+10. How to access array elements?
+11. Difference between array and object?
+12. Difference between pop() and shift()?
+13. Difference between push() and unshift()?
+14. What is slice()? Difference between slice and splice?
+15. How to sum array values using reduce()?
+16. How to remove duplicate values from an array?
+17. How to sort an array in ascending and descending order?
+18. Difference between for of loop and forEach()?

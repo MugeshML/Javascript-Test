@@ -1,0 +1,73 @@
+          JavaScript Assessment - 1
+        -----------------------------
+1. What are the features of JavaScript ?
+
+2. What is the difference between var, let, and const in JavaScript?
+
+3. What is hoisting in JavaScript variables? 
+
+4. Is it possible to declare the same variable name twice with var? What about let?
+
+5. console.log(a);
+    var a = 10;
+      -What will be the output?
+
+6. List all the primitive and non-primitive data types in JavaScript?
+
+7. What is NaN in JavaScript? Give an example where it appears?
+
+8. What is difference between Undefined and Null ?
+
+9. How do push() and unshift() differ?
+
+10. What is the difference between slice() and splice()?
+11. let arr = [1, 2, 3, 4];
+	arr.pop()
+    console.log(arr);
+	-What will be the output?
+
+12. How do you convert [1, 2, 3] into "1-2-3" using an array method?
+
+13. Use reduce() to calculate the sum of [10, 20, 30, 40].
+
+14. How do you check if an element exists in an array? (using includes())
+
+15. How do you remove duplicates from [1, 2, 2, 3, 4, 4]?
+
+16. Convert the given an array to string [10, 20, "Chennai", "AndhraPradesh"]
+
+17. Remove 30, 40 elements from an array [10, 20, 30, 40, 50, 60]
+
+18. Add the new values 4,5,6 to the array in an index 3 [1, 2, 3, 7, 8, 9]
+
+19. Iterate the given value to get an even and odd numbers[18, 9, 1, 22, 16, 26, 15]
+
+20. Print the given an array values like Vertical output use any array method? 
+    let arr = ["Apple", "Banana", "Carrot", "Orange"]
+    let str = [10, 20, 30, 40, 50]
+
+21. Cut portion of given string value "JavaScript With Playwright" to print only "Playwright"
+
+22. Which are the String methods has return type is boolean ?
+
+23. How do you repeat a string "ha" 3 times → "hahaha"?
+
+24. How do you convert "hello" → "HELLO" and "WORLD" → "world"?
+
+25. let str = "hello world";
+   console.log(str.startsWith("hello"));
+   console.log(str.endsWith("world"));
+	-What will the output?
+
+26. How do you replace "JavaScript with playwright, JavaScript with cypress" into "Type" where "Java" came?
+
+27. Extract only the numbers from "Order123Number456".
+
+28. Given "madam", check if it’s a palindrome using string methods?
+
+29. How do you sort numbers [5, 1, 10, 23, 7, 35] in ascending and descending order?
+
+30. How do you sort alphabetic order ["Banana", "Cherry", "Apple", "Dragon"]
+
+
+

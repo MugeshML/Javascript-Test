@@ -1,0 +1,62 @@
+               JAVASCRIPT ASSESSMENT - 3
+	      ------------------------------
+
+
+1. What are the different ways to declare variables in JavaScript?
+
+2. What is the difference between var, let, and const? 
+
+3. What is variable hoisting?
+
+4. Explain the difference between undefined and not defined.
+
+5. What are the primitive data types in JavaScript?
+
+6. What is the difference between null and undefined?
+
+7. What is NaN? How can you check if a value is NaN?
+
+8. How does JavaScript handle dynamic typing?
+
+9. How do you convert a string to a number (and vice versa)?
+
+10. How do you define a class in JavaScript?
+
+11. What is the difference between a class and a constructor function?
+
+12. What is inheritance in JavaScript classes?
+
+13. How do you use the extends and super keywords?
+
+14. What are static methods and properties?
+
+15. What is a function expression vs a function declaration?
+
+16. What are arrow functions, and how do they differ from normal functions?
+
+17. What is the difference between parameters and arguments?
+
+18. What is the this keyword inside a function?
+
+19. Explain callback functions.
+
+20. What is the difference between synchronous and asynchronous functions?
+
+21. What is a Promise in JavaScript ?
+
+22. Why do we use Promises ?
+
+23. How do you consume a Promise? Using .then() and .catch().
+
+24. What is .finally() in Promise?
+
+25. What is async ?
+
+26. What does await do ?
+
+27. Error handling in async/await?
+
+28. Can we use await without async?
+
+
+

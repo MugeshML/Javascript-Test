@@ -1,0 +1,84 @@
+		JAVASCRIPT ASSESSMENT - 2
+	      ------------------------------
+
+
+1. What is the difference between == and === in JavaScript?
+
+2. console.log(5 + "5");
+   console.log(5 * "2");
+	-What is the result of?
+
+3. What does typeof NaN, typeof null, typeof undefined return?
+
+4. Explain the difference between ++i and i++.
+
+5. let a = 10;
+  let b = 20;
+  console.log(a > b && a < b);
+  console.log(a > b || a < b);
+	-What is the result?
+
+6. How does the ternary operator work in JavaScript? Write an example.
+
+7. console.log(0 == false);
+   console.log(0 === false);
+	-What will this return?
+
+8. Write a program to check whether a number is even or odd using if...else.
+
+9. What is the difference between switch and if...else?
+
+10. Write a program using switch that prints the day of the week (1 → Monday upto 7 → Sunday).
+
+11. Rewrite this using a ternary operator:
+   if (marks >= 40) {
+    console.log("Pass");
+   } else {
+    console.log("Fail");
+   }
+
+12. Write a for loop to print numbers from 1 to 10.
+
+13. Write a for loop to print only even numbers from 1 to 20.
+
+14. Write a program to reverse a string using a loop (not reverse() method).
+
+15. Write a program using a loop to print the multiplication table of 5. (example : 5 x 1 = 5)
+
+16. Write a while loop to calculate the sum of numbers 1 to 5.
+
+17. Create mini calculator using conditional statement?
+
+18. What’s the output of:
+   let a = 0;
+   console.log(a || 100);
+   console.log(a ?? 100)
+
+19. What’s the result of NaN === NaN and why?
+
+20. What’s the result of :
+    null == null, null === null, undefined == undefined, undefined === undefined, null == undefined, null === undefined  and why?
+
+21. What’s the difference between break and return inside a loop?
+
+22. Difference between switch and if when checking ranges?
+
+23. When should you use the ternary operator instead of if...else
+
+24. Write code to classify a score:
+
+>=90 → "A"
+
+>=75 → "B"
+
+>=50 → "C"
+
+Else → "Fail"
+
+ 
+
+
+
+
+
+
